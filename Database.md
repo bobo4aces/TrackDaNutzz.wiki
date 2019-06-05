@@ -1,2 +1,2 @@
 [[images/database.jpg]]
-[[images/database_v2.jpg]]
+[[images/databasev2.jpg]]
