@@ -1,3 +1,3 @@
 Welcome to the TrackDaNutzz wiki!
 
-[[images/db.jpg]]
+![image](images/db.jpg)
