@@ -6,6 +6,18 @@ VPIP in poker measures how often you voluntarily pay money into a hand before se
 The PFR statistic indicates how often you have raised before the flop is seen. A high value is an indicator of an aggressive player.
 ### * 3-betting(3B) and 4-betting(4B)
 A 3-bet occurs when one player makes a preflop raise and another player re-raises. A 4-bet happens when someone re-raises the 3-bet! These pots are larger than single-raised pots and are integral to your long-term win rate.
+
+The numbers refer to the level or tier of the betting. It has nothing to do with the size of the bets chosen, nor the number of players involved.
+The first tier preflop is the posting of the blinds - the 1-bet if you like. Then, as soon as someone raises, this bet is known as a raise - the 2-bet, or second tier. If another player re-raises, that is commonly referred to as a 3-bet, as the betting has reached its third tier. The same is then true for 4-betting and 5-betting. Any calls in between raises do not increase the betting tier.
+Blinds - 1-bet
+Raise - 2-bet
+Reraise - 3bet
+Rereraise - 4bet
+Rerereraise - 5bet
+Note that the size of the bets has no bearing on the tiers, so if a player simply pushes all in preflop as his open raise, this bet is at the “2” level.
+Postflop, no blinds are posted, so the betting tiers start from scratch. Often, I hear players refer to a postflop bet as a raise, or a raise as a 3-bet, when in fact it follows the same simple structure:
+Bet/Raise/Reraise = 1-bet/2-bet/3-bet
+
 ## Postflop Stats
 ### * Postflop Aggression Frequency (AF)
 = Total Bets + Total Raises / Total Calls
